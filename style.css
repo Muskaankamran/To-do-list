@@ -1,4 +1,3 @@
-
 body {
     font-family: 'Gentium Plus', serif;
     background: linear-gradient(50deg, #ffc8dd 50%, #bde0fe 50%);
@@ -9,7 +8,6 @@ body {
     margin: 0;
 }
 
-
 .content {
     background-color: #ffffff;
     padding: 40px 30px;
@@ -19,7 +17,7 @@ body {
     max-width: 400px;
 }
 
-.nav{
+.nav {
     display: flex;
     justify-content: space-between;
     margin-bottom: 30px;
@@ -43,7 +41,6 @@ body {
     background-color: #cdb4db;
 }
 
-
 .main {
     display: flex;
     flex-direction: column;
@@ -59,7 +56,6 @@ body {
 #signUp {
     display: none;
 }
-
 
 input[type="text"],
 input[type="password"],
@@ -84,7 +80,6 @@ input::placeholder {
     color: #cdb4db;
 }
 
-
 button {
     background-color: #c67bdd;
     color: white;
@@ -100,7 +95,6 @@ button {
 button:hover {
     background-color: #a35ac0;
 }
-
 
 .enquire {
     display: flex;

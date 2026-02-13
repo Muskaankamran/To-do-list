@@ -1,11 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
-    <script type="module" src="dashboard.js"></script>
+<div class="container mt-5">
+  <h2 class="text-center mb-4">My To-Do List</h2>
+  <form id="todoForm" class="d-flex justify-content-center mb-4">
+    <input type="text" id="taskInput" class="form-control w-50 me-2" placeholder="Add new task..." required>
+    <button type="submit" class="btn btn-primary">Add</button>
+  </form>
+
+  <div class="row" id="todoList"></div>
+</div>
+
+<script type="module" src="dashboard.js"></script>
 </body>
 </html>

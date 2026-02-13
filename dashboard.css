@@ -1,0 +1,29 @@
+#todoList .card {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#todoList .card:hover {
+  transform: scale(1.03);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+#todoList .card button {
+    margin-top: 5px;    
+    margin-right: 5px;  
+}
+
+#todoList .card {
+    display: flex;
+    flex-direction: column; 
+    gap: 10px;            
+}
+#todoList .card .btn-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px; /* space between buttons */
+    margin-top: 10px;
+}
